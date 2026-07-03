@@ -92,7 +92,7 @@ for i = 0,100 do
 	task.wait(math.random(8,22)/100)
 end
 
-status.Text = "Prank complete!"
+status.Text = "u've got ratted for trying to cheat we've got ur data"
 percent.Text = "Nothing was downloaded or collected."
 
 task.wait(3)
